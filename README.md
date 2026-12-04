@@ -1,69 +1,49 @@
-## 👋 Hi there
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2b1055,100:7b2cbf&height=180&section=header&text=Valentim&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=40" />
 
-Meu nome é Valentim e sou um desenvolvedor FullStack com foco em Frontend.
+<p align="center"><a href="README.en.md">Read in English</a></p>
 
-Gosto de me aprofundar em conhecimentos de Next.js, React, Vue.js e Node.js.
+<img align="right" width="190" alt="Kenny Steam" src="https://files.valentim.software/kenny/Kenny-Steam.gif" />
 
-<a href="https://valentim.software" target="_blank">
-  Visite meu Site/Portfólio
-</a>
+### Sobre mim
 
-###
+- Desenvolvedor de Software | Tech Lead na **Asten AVMB**
+- Mestre em Ciência da Computação pela **UFSM**
+- Tecnólogo em Sistemas para Internet pela **UFSM**
 
-<div align="center">
-  <a href="https://github.com/Valentim-Gab">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Valentim-Gab&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Valentim-Gab&layout=compact&langs_count=7&theme=midnight-purple" />
-</div>
+<br clear="right" />
 
-#
-  
-<div style="display: inline-block;" align="center"><br>
-  <img align="center" alt="Valentim-C" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg">
-  <img align="center" alt="Valentim-Delphi" height="40" width="40" src="https://img.icons8.com/officel/80/delphi-ide.png">
-  <img align="center" alt="Valentim-Python" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
-  <img align="center" alt="Valentim-Java" height="45" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-  <img align="center" alt="Valentim-Spring" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg">
-  <img align="center" alt="Valentim-HTML" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Valentim-CSS" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Valentim-Sass" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg">
-  <img align="center" alt="Valentim-Tailwind" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg">
-  <img align="center" alt="Valentim-Javascript" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
-  <img align="right" alt="Valentim-Kenny-Steam-pic" width="140" style="border-radius:50px;" src="https://files.valentim.software/kenny/Kenny-Steam.gif">
-  <br /><br />
-  <img align="center" alt="Valentim-Typescript" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
-  <img align="center" alt="Valentim-Angular" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg">
-  <img align="center" alt="Valentim-React" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
-  <img align="center" alt="Valentim-NextJs" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg">
-  <img align="center" alt="Valentim-Vue.js" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg">
-  <img align="center" alt="Valentim-Quasar-Framework" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quasar/quasar-original.svg">
-  <img align="center" alt="Valentim-NestJs" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg">
-  <img align="center" alt="Valentim-PostgreSQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
-  <img align="center" alt="Valentim-Figma" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg">
-  <img align="center" alt="Valentim-Docker" height="50" width="55" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg">
-</div>
-
-#
-  
-<div align="center">
-  <a href="https://bit.ly/3uDxit5" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://www.instagram.com/valentim_gab" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://www.twitch.tv/kenny_steam_" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>
-  <a href="https://discord.gg/Kcxn7mb" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:gabrielvalentimxavier@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/valentim-gab" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>  
-</div>
-
-<!-- #
-<br />
+### Stack
 
 <div align="center">
-  <img src="https://profile-counter.glitch.me/Valentim-Gab/count.svg?"  />
+  <img src="https://skillicons.dev/icons?i=ts,js,vue,nuxtjs,react,nextjs,angular,tailwind,sass&theme=dark" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,java,spring,py,c,postgres,docker,figma&theme=dark" />
+  <img height="48" width="48" alt="Quasar" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/quasar/quasar-original.svg" />
+  <img height="48" width="48" alt="Delphi" src="https://img.icons8.com/officel/80/delphi-ide.png" />
 </div>
 
-<!-- #
+### Projetos em destaque
 
 <div align="center">
+  <a href="https://github.com/Valentim-Gab/bullying-detector"><img width="32%" src="https://socialify.git.ci/Valentim-Gab/bullying-detector/image?description=1&descriptionEditable=IA%20que%20detecta%20ass%C3%A9dio%20moral%20em%20conversas&font=Inter&language=1&name=1&owner=0&pattern=Circuit%20Board&theme=Dark" /></a>
+  <a href="https://github.com/Valentim-Gab/sx-system"><img width="32%" src="https://socialify.git.ci/Valentim-Gab/sx-system/image?description=1&descriptionEditable=Blog%20em%20Next.js%2C%20painel%20em%20Tauri%20e%20API%20em%20Nest.js&font=Inter&language=1&name=1&owner=0&pattern=Circuit%20Board&theme=Dark" /></a>
+  <a href="https://github.com/Valentim-Gab/pilacoin"><img width="32%" src="https://socialify.git.ci/Valentim-Gab/pilacoin/image?description=1&descriptionEditable=Criptomoeda%20acad%C3%AAmica%3A%20minerador%2C%20validador%20e%20carteira&font=Inter&language=1&name=1&owner=0&pattern=Circuit%20Board&theme=Dark" /></a>
+</div>
 
-  ![Snake animation](https://github.com/Valentim-Gab/Valentim-Gab/blob/output/github-contribution-grid-snake.svg)
-</div> -->
+### GitHub em números
+
+<div align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Valentim-Gab&theme=tokyonight" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Valentim-Gab&theme=tokyonight" />
+</div>
+
+### Onde me encontrar
+
+<div align="center">
+  <a href="https://valentim.software" target="_blank"><img src="https://img.shields.io/badge/Portfólio-7B2CBF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/valentim-gab" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:gabrielvalentimxavier@gmail.com"><img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://lattes.cnpq.br/0953585639641105" target="_blank"><img src="https://img.shields.io/badge/Lattes-005A9C?style=for-the-badge&logo=bookstack&logoColor=white" /></a>
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2cbf,100:2b1055&height=110&section=footer" />
